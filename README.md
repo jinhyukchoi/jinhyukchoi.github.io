@@ -1,1 +1,1 @@
-# jinhyukchoi.github.io
+# JinhyukChoi.github.io
